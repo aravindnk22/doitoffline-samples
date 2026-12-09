@@ -1,0 +1,8 @@
+Datum;Km-Stand Beginn;Km-Stand Ende;Km;Fahrtart;Reiseziel;Reisezweck;Geschäftspartner
+03.11.2026;12000;12045;45;Dienstfahrt;Köln, Hohenzollernring 12;Kundentermin;Müller GmbH
+03.11.2026;12045;12090;45;Dienstfahrt;Büro Bonn;Rückfahrt;
+04.11.2026;12090;12114;24;Arbeitsweg;;;
+05.11.2026;12130;12180;50;Privat;;;
+06.11.2026;12180;12260;80;Dienstfahrt;;Kundentermin;
+07.11.2026;12260;12284;24;Arbeitsweg;;;
+10.11.2026;12284;12400;116;Dienstfahrt;Düsseldorf Messe;Messebesuch;Messe Düsseldorf GmbH

@@ -1,0 +1,74 @@
+From MAILER-DAEMON Mon Nov  2 09:00:00 2026
+From: "Tom Baker" <tom.baker@acme.example>
+To: "Jane Doe" <jane.doe@example.com>
+Cc: Priya Shah <priya.shah@acme.example>
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Subject: Your shift pattern
+Message-ID: <1@acme.example>
+Content-Type: text/plain; charset=utf-8
+
+Hi Jane,
+
+Priya will call you on 07700 900456 about the rota from 16 November.
+If anything is unclear, reply to me or Priya.
+
+Tom
+
+From MAILER-DAEMON Mon Nov  3 09:00:00 2026
+From: Priya Shah <priya.shah@acme.example>
+To: Tom Baker <tom.baker@acme.example>
+Date: Tue, 03 Nov 2026 14:02:00 +0000
+Subject: Re: Jane's complaint
+Content-Type: text/plain; charset=utf-8
+
+Tom, Jane Doe raised a grievance about the rota. I have asked Mark Evans in HR to look at it.
+My mobile is +44 7700 900123 if you need me today.
+
+From MAILER-DAEMON Mon Nov  4 09:00:00 2026
+From: Tom Baker <tom.baker@acme.example>
+To: Priya Shah <priya.shah@acme.example>
+Date: Wed, 04 Nov 2026 11:30:00 +0000
+Subject: Lunch order
+Content-Type: text/plain
+
+Pizza on Friday? Margherita for me.
+
+From MAILER-DAEMON Mon Nov  5 09:00:00 2026
+From: HR Team <hr@acme.example>
+To: jane.doe@example.com
+Date: Thu, 05 Nov 2026 16:45:00 +0000
+Subject: =?UTF-8?B?UsOpc3Vtw6kgb2YgeW91ciBtZWV0aW5n?=
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="XYZ"
+
+--XYZ
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<p>Dear Jane,</p><p>Attached are the notes from your meeting with Mark Evans =
+(mark.evans@acme.example). Caf=C3=A9 vouchers are on their way.</p>
+--XYZ
+Content-Type: application/pdf; name="notes.pdf"
+Content-Disposition: attachment; filename="notes.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjcKJYGBgYEKCjYgMCBvYmoKPDwKL0ZpbHRlciAvRmxhdGVEZWNvZGUKL0xlbmd0aCAy
+NTMKPj4Kc3RyZWFtCnicjZDNSkQxDIX3eYquBTFNm5+CCDP33sGFG6EvIDIOii5GxOf3dHQ24gUp
+TZuT0HynR9p24jTW+4Gubvevn/uP58eHS+cWNdijpVxTfyJBvKN8as1JOXlw6m90XWdTU6/WbDEX
+RtwhUy8yCZciXIdi6JpNoAtUKWPbTeov1C9o6XRPxzWW5lUsRC1Szn+z6DeLso8JBbMWr2WD2RvL
+IFLcqu1wggnEGX1b3BRcqIOVBX4VbMgr1DZeAWuT5X+UwszB2sJWKcvPjxWQgA+TCqyt8IwexHMN
+Hs61OhgLKnpSA9nsbNNwaYa/hgu8HucclQmqy+zq/MvPF2rxb8EKZW5kc3RyZWFtCmVuZG9iagoK
+NyAwIG9iago8PAovRmlsdGVyIC9GbGF0ZURlY29kZQovVHlwZSAvT2JqU3RtCi9OIDUKL0ZpcnN0
+IDI2Ci9MZW5ndGggMzg1Cj4+CnN0cmVhbQp4nNVT3UvDMBB/z19xj/ogSbM0TWUM9tEqyFA2QVF8
+6NowKiORNpP533vX7oMh4rOEI7n7/e4ul9xFIECCUjCAxICCeCAhBh0pGA4Zf/z6sMAfirVtGb+r
+qxZeERWwgDfGp37rAkRsNGIn7rQIxcavWe8EEZEPjIfGV9vSNjDMszwXIhFCaIWihZAz3KcoKYpE
+HTFp8IySqL2gLRkIMRgjlveik96H8I4b7/0z3JGriTPrucr0+jEv5cr6GPKv+6Qjxue+mhXBwsXs
+WgqpIyniCBNK+XKJz9HYIvj/W1x3/9q7Xys8++fcu8D4crsKnUrGiPFJ0VpCgN/azacNdVkwnrnS
+V7VbA3+q3di19cFwHpEahtqmsdRVXd/whW39timxkYjXRabDMfhVIlKDlScmxd7tXE5YmiipjYy1
++YnRDxgRp0bvMbwKf75fvduyS0Fqtgs3y0Cv0RvINrdVXUz8DudA4IrTGIySNA1j53yg+egmwwWs
+gjS9nxZ0/gZdKtQvCmVuZHN0cmVhbQplbmRvYmoKCjggMCBvYmoKPDwKL1NpemUgOQovUm9vdCAy
+IDAgUgovSW5mbyAzIDAgUgovRmlsdGVyIC9GbGF0ZURlY29kZQovVHlwZSAvWFJlZgovTGVuZ3Ro
+IDQyCi9XIFsgMSAyIDIgXQovSW5kZXggWyAwIDkgXQo+PgpzdHJlYW0KeJxjYGD4/5+JgZ2BAUQw
+gggmEMEMIlgYGQQYGBgZw4AEsy0DAwBdFgLgCmVuZHN0cmVhbQplbmRvYmoKCnN0YXJ0eHJlZgo4
+MjkKJSVFT0Y=
+--XYZ--

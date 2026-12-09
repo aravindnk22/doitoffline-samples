@@ -1,0 +1,6 @@
+Current rent: 90000
+Average rent (RERA index): 120000
+Contract ends: 2027-03-31
+Notice received: 2026-12-15
+New rent asked: 99000
+

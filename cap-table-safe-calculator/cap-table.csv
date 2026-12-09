@@ -1,0 +1,7 @@
+Name,Type,Shares,Amount,Cap,Discount
+Founder A,Common,4500000,,,
+Founder B,Common,4500000,,,
+Granted options,Options,600000,,,
+Unallocated pool,Pool,400000,,,
+Angel,Post-money SAFE,,500000,$6.7M,
+Seed fund,SAFE,,1000000,10000000,20%

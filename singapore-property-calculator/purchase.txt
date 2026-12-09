@@ -1,0 +1,10 @@
+Price: 1,500,000
+Buyer: Singapore citizen
+Properties owned: 0
+Type: Private condo
+Monthly income: 15,000
+Variable income: 3,000
+Other debts: 800
+Interest rate: 3%
+Loan tenure: 30
+

@@ -1,0 +1,9 @@
+Konto;DE89 3704 0044 0532 0130 00
+Zeitraum;01.01.2026 - 28.02.2026
+
+Buchungstag;Verwendungszweck;Betrag (EUR);Saldo
+02.01.2026;Lastschrift Stadtwerke Muenster Strom Januar;-84,50;1415,50
+03.01.2026;Gehalt Januar Beispiel GmbH;2850,00;4265,50
+05.01.2026;Kartenzahlung REWE Markt 4711;-63,12;4202,38
+15.01.2026;Dauerauftrag Miete Wohnung;-950,00;3252,38
+02.02.2026;Lastschrift Stadtwerke Muenster Strom Februar;-84,50;3167,88

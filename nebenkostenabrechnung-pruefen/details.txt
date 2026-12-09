@@ -1,0 +1,9 @@
+Abrechnungszeitraum: 01.01.2025 - 31.12.2025
+Zugang: 15.01.2027
+Wohnfläche: 75
+Gesamtfläche: 900
+Vorauszahlungen: 1.800,00
+Nachzahlung: 512,30
+Grundsteuer: 3.600,00; 300,00
+Verwaltungskosten: 3.000,00; 250,00
+Gebäudeversicherung: 6.000,00; 562,30

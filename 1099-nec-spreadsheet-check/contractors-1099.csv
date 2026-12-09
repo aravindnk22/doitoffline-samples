@@ -1,0 +1,8 @@
+Recipient name,TIN,TIN type,Address,City,State,ZIP,Nonemployee compensation
+Jane Smith,212-55-4321,SSN,1 Main St,Boston,MA,2134,"$4,500.00"
+Acme Design LLC,41234567,EIN,20 Elm St,Hartford,CT,6103,"$3,000.00"
+Bob Jones,666-12-3456,SSN,5 Oak Ave,Austin,TX,78701,"$2,200.00"
+Carla Ruiz,,,9 Pine Rd,Denver,co,80202,"$1,200.00"
+Delta Studio Inc,07-7654321,EIN,77 Bay St,Miami,FL,33101,"$2,500.00"
+Jane Smith,212-55-4321,SSN,1 Main St,Boston,MA,02134,$800.00
+Janet Smith,322-55-4321,SSN,14 Ash St,Albany,XX,12207,"$1,500.00"

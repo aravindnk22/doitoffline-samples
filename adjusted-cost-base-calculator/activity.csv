@@ -1,0 +1,6 @@
+Date,Action,Symbol,Quantity,Price,Commission,Currency,Account,Net Amount
+2026-01-05,Buy,XEQT,100,10.00,10,CAD,Margin,
+2026-02-01,Buy,XEQT,100,12.00,10,CAD,Margin,
+2026-03-01,Return of capital,XEQT,0,,,CAD,Margin,50
+2026-03-15,Sell,XEQT,150,9.00,10,CAD,Margin,
+2026-03-25,Buy,XEQT,50,9.00,10,CAD,Margin,

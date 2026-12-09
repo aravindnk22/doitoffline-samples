@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Made-up eCH-0196 e-tax statement for tests: one typo in the securities total tax value. -->
+<taxStatement xmlns="http://www.ech.ch/xmlns/eCH-0196/2" id="CH00000EXAMPLE20251231" creationDate="2026-02-10T09:00:00" taxPeriod="2025" periodFrom="2025-01-01" periodTo="2025-12-31" country="CH" canton="BE" totalTaxValue="67625" totalGrossRevenueA="820" totalGrossRevenueB="126.72" totalWithHoldingTaxClaim="287" minorVersion="22">
+  <institution name="Beispiel Kantonalbank"/>
+  <client clientNumber="445566" salutation="2" firstName="Anna" lastName="Beispiel"/>
+  <listOfBankAccounts totalTaxValue="42000" totalGrossRevenueA="210" totalGrossRevenueB="0" totalWithHoldingTaxClaim="73.5">
+    <bankAccount bankAccountName="Privatkonto" bankAccountCountry="CH" bankAccountCurrency="CHF" totalTaxValue="42000" totalGrossRevenueA="210" totalGrossRevenueB="0" totalWithHoldingTaxClaim="73.5" iban="CH9300762011623852957">
+      <taxValue referenceDate="2025-12-31" balanceCurrency="CHF" balance="42000" value="42000"/>
+      <payment paymentDate="2025-12-31" name="Zins" amountCurrency="CHF" amount="210" grossRevenueA="210" grossRevenueB="0" withHoldingTaxClaim="73.5"/>
+    </bankAccount>
+  </listOfBankAccounts>
+  <listOfLiabilities totalTaxValue="380000" totalGrossRevenueB="5700">
+    <liabilityAccount bankAccountName="Hypothek Bern" bankAccountCountry="CH" bankAccountCurrency="CHF" totalTaxValue="380000" totalGrossRevenueB="5700" bankAccountNumber="HYP-778">
+      <taxValue referenceDate="2025-12-31" balanceCurrency="CHF" balance="380000" value="380000"/>
+    </liabilityAccount>
+  </listOfLiabilities>
+  <listOfExpenses totalExpenses="120">
+    <expense name="Depotgebühr 2025" amountCurrency="CHF" expenses="120" expenseType="22" depotNumber="D-1"/>
+  </listOfExpenses>
+  <listOfSecurities totalTaxValue="25625" totalGrossRevenueA="610" totalGrossRevenueB="126.72" totalWithHoldingTaxClaim="213.5" totalLumpSumTaxCredit="19.01" totalNonRecoverableTax="0" totalAdditionalWithHoldingTaxUSA="0">
+    <depot depotNumber="D-1">
+      <security positionId="1" country="CH" currency="CHF" quotationType="PIECE" securityCategory="SHARE" securityName="Nestlé SA" valorNumber="3886335" isin="CH0038863350">
+        <taxValue referenceDate="2025-12-31" quotationType="PIECE" quantity="200" balanceCurrency="CHF" unitPrice="82.5" value="16500"/>
+        <payment paymentDate="2025-04-23" exDate="2025-04-17" name="Dividende" quotationType="PIECE" quantity="200" amountCurrency="CHF" amountPerUnit="3.05" amount="610" exchangeRate="1" grossRevenueA="610" grossRevenueB="0" withHoldingTaxClaim="213.5"/>
+      </security>
+      <security positionId="2" country="US" currency="USD" quotationType="PIECE" securityCategory="FUND" securityName="Vanguard Total Stock Market ETF" valorNumber="1769252" isin="US9229087690">
+        <taxValue referenceDate="2025-12-31" quotationType="PIECE" quantity="40" balanceCurrency="USD" unitPrice="260" exchangeRate="0.88" value="9152"/>
+        <payment paymentDate="2025-12-24" exDate="2025-12-22" name="Dividend" quotationType="PIECE" quantity="40" amountCurrency="USD" amountPerUnit="3.6" amount="144" exchangeRate="0.88" grossRevenueA="0" grossRevenueB="126.72" withHoldingTaxClaim="0" lumpSumTaxCredit="1" lumpSumTaxCreditPercent="15" lumpSumTaxCreditAmount="19.01" nonRecoverableTaxAmount="0" additionalWithHoldingTaxUSA="0"/>
+      </security>
+    </depot>
+  </listOfSecurities>
+</taxStatement>

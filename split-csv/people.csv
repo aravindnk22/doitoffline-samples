@@ -1,0 +1,9 @@
+id,name,email,city
+1,Ada Lovelace,ada@example.com,London
+2,"Grace Hopper",grace@example.com,"New York, NY"
+3,Ada Lovelace,ADA@example.com ,London
+1,Ada Lovelace,ada@example.com,London
+4,"Quote ""Q"" Person",q@example.com,"Line one
+Line two"
+5,Zoë Ångström,zoe@example.com,Malmö
+2,"Grace Hopper",grace@example.com,"New York, NY"

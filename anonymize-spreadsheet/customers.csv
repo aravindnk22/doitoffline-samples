@@ -1,0 +1,41 @@
+Customer ID,Full name,Email,Phone,IBAN,Street address,Postcode,City,Date of birth,Plan,Total spend,Notes
+C-1001,Noah Fernández,noah.fernandez1@mail.example,+44 7690 830099,FR2445677448340783191441167,Hauptstraße 73,11122,Paris,1979-05-09,Pro,690.52,VIP
+C-1002,Ingrid Dubois,ingrid.dubois2@mail.example,+44 7941 295414,DE84067157834685479382,Rue de Rivoli 114,SW1A 1AA,Paris,1952-04-24,Team,239.57,Prefers email
+C-1003,Lukas Dubois,lukas.dubois3@mail.example,+44 7282 664253,DE87347872650785807499,Rue de Rivoli 34,11122,Stockholm,1999-12-01,Team,264.51,VIP
+C-1004,Tomás O'Brien,tomas.obrien4@mail.example,+44 7531 001703,FR5391554506241774190518364,Rue de Rivoli 42,SW1A 1AA,Paris,1950-10-16,Pro,736.97,
+C-1005,Kwame Jensen,kwame.jensen5@mail.example,+44 7035 059490,NL2624921913051694,Hauptstraße 105,1012 AB,Berlin,1975-09-09,Pro,562.24,Called back on 89 March
+C-1006,Liam Smith,liam.smith6@mail.example,+44 7195 867162,DE55953885048972909258,Baker Street 78,SW1A 1AA,Stockholm,1974-04-08,Pro,401.32,Prefers email
+C-1007,Liam Kowalski,liam.kowalski7@mail.example,+44 7468 187443,DE78342608970681733183,Hauptstraße 50,1012 AB,Amsterdam,1991-04-20,Basic,553.73,
+C-1008,Noah Rossi,noah.rossi8@mail.example,+44 7982 412688,NL7391673279142403,Rue de Rivoli 116,10115,Paris,1988-06-11,Pro,755.96,Called back on 16 March
+C-1009,Léa Smith,lea.smith9@mail.example,+44 7197 142880,DE45292330664931408843,Hauptstraße 115,11122,Paris,1974-09-10,Pro,558.89,
+C-1010,Noah Kowalski,noah.kowalski10@mail.example,+44 7916 414831,DE54751691832455611371,Calle Mayor 54,10115,Amsterdam,1971-09-08,Pro,379.02,Called back on 36 March
+C-1011,Liam Jensen,liam.jensen11@mail.example,+44 7014 001087,DE16591161196093883666,Calle Mayor 120,SW1A 1AA,London,1970-02-02,Basic,878.96,Prefers email
+C-1012,Aoife Novak,aoife.novak12@mail.example,+44 7414 187999,FR8245715381783069764361421,Rue de Rivoli 36,75008,London,1961-05-19,Basic,525.63,VIP
+C-1013,Mia Johansson,mia.johansson13@mail.example,+44 7589 380767,DE51550916248502059969,Hauptstraße 8,11122,Berlin,1971-08-21,Pro,718.10,Prefers email
+C-1014,Ingrid Kowalski,ingrid.kowalski14@mail.example,+44 7570 189252,FR4508651841308181695994485,Baker Street 29,10115,Berlin,1983-11-10,Basic,408.36,
+C-1015,Sofia Fernández,sofia.fernandez15@mail.example,+44 7169 439076,FR3463417294199025149063812,Via Roma 4,11122,Paris,1957-08-19,Basic,153.49,
+C-1016,Lukas Fernández,lukas.fernandez16@mail.example,+44 7502 022868,DE81160110435099553161,Via Roma 120,75008,Amsterdam,1964-06-20,Basic,768.14,Prefers email
+C-1017,Kwame Novak,kwame.novak17@mail.example,+44 7561 688516,NL4923761719144264,Calle Mayor 61,10115,London,1974-04-04,Team,192.77,
+C-1018,Mateo Smith,mateo.smith18@mail.example,+44 7728 914235,FR7849332633599328343300446,Rue de Rivoli 76,75008,Stockholm,1979-02-14,Team,70.86,VIP
+C-1019,Léa Fernández,lea.fernandez19@mail.example,+44 7347 800687,NL6089899173986956,Rue de Rivoli 25,SW1A 1AA,Stockholm,1990-10-16,Basic,575.95,VIP
+C-1020,Ingrid Kowalski,ingrid.kowalski20@mail.example,+44 7862 991600,DE44601378225631208390,Calle Mayor 19,10115,London,1957-09-05,Team,134.69,Prefers email
+C-1021,Jonas Kowalski,jonas.kowalski21@mail.example,+44 7857 654275,DE28630964651137516233,Kungsgatan 84,10115,Stockholm,1994-03-22,Team,209.06,
+C-1022,Björn Johansson,bjorn.johansson22@mail.example,+44 7384 812163,FR7120031434237524220098315,Baker Street 117,10115,Paris,1988-09-09,Pro,762.87,
+C-1023,Kwame Smith,kwame.smith23@mail.example,+44 7816 369163,FR7997102828434675856684059,Via Roma 71,75008,Stockholm,1961-01-08,Basic,355.85,Prefers email
+C-1024,Liam Johansson,liam.johansson24@mail.example,+44 7207 935857,DE55312027982848737546,Via Roma 83,10115,Berlin,1958-12-02,Basic,309.48,Called back on 44 March
+C-1025,Mateo Rossi,mateo.rossi25@mail.example,+44 7164 596457,DE36705927013158331019,Kungsgatan 68,10115,Paris,1952-12-23,Team,326.27,
+C-1026,Ingrid García,ingrid.garcia26@mail.example,+44 7745 322631,DE25932220742415330738,Calle Mayor 79,10115,London,1994-02-16,Basic,883.89,VIP
+C-1027,Léa Kowalski,lea.kowalski27@mail.example,+44 7245 870525,NL7506291045066110,Hauptstraße 29,1012 AB,Paris,1997-01-14,Pro,896.17,
+C-1028,Olivia O'Brien,olivia.obrien28@mail.example,+44 7579 753293,DE06497764363729939254,Rue de Rivoli 83,SW1A 1AA,London,1992-07-04,Pro,577.90,Prefers email
+C-1029,Chloé Fernández,chloe.fernandez29@mail.example,+44 7384 672938,DE34175916136536834603,Baker Street 64,10115,Stockholm,1976-05-15,Pro,540.56,Called back on 40 March
+C-1030,Mia Johansson,mia.johansson30@mail.example,+44 7435 735011,DE37668119619503775185,Kungsgatan 20,10115,Berlin,1998-08-27,Pro,390.95,
+C-1031,Emma Rossi,emma.rossi31@mail.example,+44 7118 918248,NL9761164436093488,Via Roma 65,11122,Paris,1969-06-02,Pro,152.87,VIP
+C-1032,Mia Johansson,mia.johansson32@mail.example,+44 7589 199998,FR1292788305859711830212621,Kungsgatan 30,75008,Paris,1983-11-21,Team,480.57,VIP
+C-1033,Olivia Schulz,olivia.schulz33@mail.example,+44 7238 567761,DE71625952260515204413,Via Roma 75,SW1A 1AA,London,1966-08-05,Basic,838.39,VIP
+C-1034,Chloé Dubois,chloe.dubois34@mail.example,+44 7346 636871,DE46101889322753773825,Rue de Rivoli 27,1012 AB,Amsterdam,1968-03-14,Pro,391.07,VIP
+C-1035,Liam Kowalski,liam.kowalski35@mail.example,+44 7513 875665,DE94752340784028637243,Rue de Rivoli 68,1012 AB,London,1982-09-19,Basic,333.36,Called back on 97 March
+C-1036,Tomás Smith,tomas.smith36@mail.example,+44 7103 222493,FR2308857264516472311405736,Rue de Rivoli 69,10115,London,1954-07-23,Pro,729.05,VIP
+C-1037,Chloé Fernández,chloe.fernandez37@mail.example,+44 7319 817024,FR4438688451583100093528846,Hauptstraße 50,10115,Stockholm,1985-02-15,Team,656.55,VIP
+C-1038,Jonas García,jonas.garcia38@mail.example,+44 7547 127390,DE30436341040164708721,Baker Street 55,11122,Stockholm,1960-10-20,Team,257.05,Prefers email
+C-1039,Chloé Smith,chloe.smith39@mail.example,+44 7287 603916,DE74933561078648274629,Hauptstraße 67,75008,London,1970-06-12,Pro,785.30,Prefers email
+C-1040,Mia O'Brien,mia.obrien40@mail.example,+44 7766 034659,NL1076724954207651,Hauptstraße 46,SW1A 1AA,Berlin,1995-02-10,Basic,278.82,Prefers email

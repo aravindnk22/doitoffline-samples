@@ -1,0 +1,7 @@
+Gross settlement: 100000
+Attorney fee: 33.3%
+Case costs: 4500
+MedPay: 5000
+Medicare lien: 8000
+Health insurance subrogation: 12000
+Hospital (LOP): 15000

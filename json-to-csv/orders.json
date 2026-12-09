@@ -1,0 +1,4 @@
+[
+  {"id": 1, "customer": {"name": "Ada", "city": "London"}, "items": ["pen", "ink"], "total": 12.5, "paid": true},
+  {"id": 2, "customer": {"name": "Grace"}, "tags": [{"k": "v"}], "note": "say \"hi\", ok", "paid": null}
+]

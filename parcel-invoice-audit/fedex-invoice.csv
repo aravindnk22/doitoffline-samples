@@ -1,0 +1,7 @@
+Tracking ID,Service Type,Shipment Date,Commit Date,Commit Time,POD Delivery Date,POD Delivery Time,Actual Weight Amount,Rated Weight Amount,Dim Length,Dim Width,Dim Height,Net Charge Amount,Recipient Company,Recipient Address Line 1,Tracking ID Charge Description,Tracking ID Charge Amount,Tracking ID Charge Description,Tracking ID Charge Amount
+111111111111,Priority Overnight,2026-11-02,2026-11-03,10:30,2026-11-03,11:42,2,2,10,8,6,45.10,,1 Main St,,,,
+222222222222,FedEx Ground,2026-11-02,,,2026-11-05,14:00,4,16,12,12,12,18.40,,9 Elm St,,,,
+333333333333,FedEx Ground,2026-11-02,,,2026-11-05,14:00,5,5,,,,16.95,Acme LLC,200 Park Ave Suite 400,Residential Delivery,5.95,Fuel Surcharge,1.20
+444444444444,FedEx Home Delivery,2026-11-02,,,2026-11-05,14:00,5,5,,,,23.00,,12 Oak Rd,Address Correction,23.00,,
+555555555555,FedEx Home Delivery,2026-11-09,,,2026-11-11,14:00,5,5,,,,23.00,,12 Oak Rd,Address Correction,23.00,,
+111111111111,Priority Overnight,2026-11-02,2026-11-03,10:30,2026-11-03,11:42,2,2,10,8,6,45.10,,1 Main St,,,,

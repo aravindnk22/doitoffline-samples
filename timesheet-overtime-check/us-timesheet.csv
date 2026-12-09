@@ -1,0 +1,15 @@
+Employee,Date,Clock in,Clock out,Unpaid break,Hourly rate,Bonus
+Alice Moreno,11/02/2026,8:00 AM,5:30 PM,30,20.00,
+Alice Moreno,11/03/2026,8:00 AM,5:30 PM,30,20.00,
+Alice Moreno,11/04/2026,8:00 AM,5:30 PM,30,20.00,
+Alice Moreno,11/05/2026,8:00 AM,5:30 PM,30,20.00,
+Alice Moreno,11/06/2026,8:00 AM,5:30 PM,30,20.00,100.00
+Alice Moreno,11/09/2026,8:00 AM,4:30 PM,30,20.00,
+Alice Moreno,11/10/2026,8:00 AM,4:30 PM,30,20.00,
+Alice Moreno,11/11/2026,8:00 AM,4:30 PM,30,20.00,
+Alice Moreno,11/12/2026,8:00 AM,4:30 PM,30,20.00,
+Bob Chen,11/02/2026,9:00 AM,5:30 PM,30,18.00,
+Bob Chen,11/03/2026,9:00 AM,5:30 PM,30,18.00,
+Bob Chen,11/04/2026,9:00 AM,5:30 PM,30,18.00,
+Bob Chen,11/05/2026,9:00 AM,5:30 PM,30,18.00,
+Bob Chen,11/06/2026,9:00 AM,5:30 PM,30,18.00,

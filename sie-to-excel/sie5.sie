@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Sie xmlns="http://www.sie.se/sie5" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <FileInfo>
+    <SoftwareProduct name="Bokföringsprogram Exempel" version="5.0" />
+    <FileCreation time="2026-01-15T10:00:00+01:00" by="AL" />
+    <Company organizationId="556123-4567" name="Fjällbacka Snickeri AB" />
+    <FiscalYears>
+      <FiscalYear start="2024-01" end="2024-12" closed="true" />
+      <FiscalYear start="2025-01" end="2025-12" primary="true" />
+    </FiscalYears>
+    <AccountingCurrency currency="SEK" />
+  </FileInfo>
+  <Accounts>
+    <Account id="1510" name="Kundfordringar" type="asset">
+      <OpeningBalance month="2025-01" amount="12500.00" />
+      <ClosingBalance month="2025-12" amount="12500.00" />
+    </Account>
+    <Account id="1930" name="Företagskonto" type="asset">
+      <OpeningBalance month="2025-01" amount="85000.00" />
+      <ClosingBalance month="2025-12" amount="107500.00" />
+    </Account>
+    <Account id="2081" name="Aktiekapital" type="liability">
+      <OpeningBalance month="2025-01" amount="-50000.00" />
+      <ClosingBalance month="2025-12" amount="-50000.00" />
+    </Account>
+    <Account id="2091" name="Balanserad vinst eller förlust" type="liability">
+      <OpeningBalance month="2025-01" amount="-47500.00" />
+      <ClosingBalance month="2025-12" amount="-47500.00" />
+    </Account>
+    <Account id="2440" name="Leverantörsskulder" type="liability">
+      <ClosingBalance month="2025-12" amount="0.00" />
+    </Account>
+    <Account id="2611" name="Utgående moms på försäljning 25 %" type="liability">
+      <ClosingBalance month="2025-12" amount="-12500.00" />
+    </Account>
+    <Account id="2641" name="Debiterad ingående moms" type="liability">
+      <ClosingBalance month="2025-12" amount="8000.00" />
+    </Account>
+    <Account id="3001" name="Försäljning inom Sverige, 25 % moms" type="income">
+      <ClosingBalance month="2025-12" amount="-50000.00" />
+    </Account>
+    <Account id="4010" name="Inköp material och varor" type="cost">
+      <ClosingBalance month="2025-12" amount="20000.00" />
+    </Account>
+    <Account id="5010" name="Lokalhyra" type="cost">
+      <ClosingBalance month="2025-12" amount="12000.00" />
+    </Account>
+  </Accounts>
+  <Dimensions>
+    <Dimension id="1" name="Kostnadsställe"><Object id="10" name="Verkstad" /><Object id="20" name="Montage" /></Dimension>
+    <Dimension id="6" name="Projekt"><Object id="P1" name="Köksrenovering Strömstad" /></Dimension>
+  </Dimensions>
+  <Journal id="A" name="Löpande bokföring">
+      <JournalEntry id="1" journalDate="2025-01-15" text="Faktura 1001 Hultgrens Bygg">
+        <EntryInfo date="2026-01-10" by="AL" />
+        <LedgerEntry accountId="1510" amount="62500.00" />
+        <LedgerEntry accountId="3001" amount="-50000.00" />
+        <LedgerEntry accountId="2611" amount="-12500.00" />
+      </JournalEntry>
+      <JournalEntry id="2" journalDate="2025-02-10" text="Inbetalning faktura 1001">
+        <EntryInfo date="2026-01-10" by="AL" />
+        <LedgerEntry accountId="1930" amount="62500.00" />
+        <LedgerEntry accountId="1510" amount="-62500.00" />
+      </JournalEntry>
+      <JournalEntry id="3" journalDate="2025-03-01" text="Hyra mars, verkstaden">
+        <EntryInfo date="2026-01-10" by="AL" />
+        <LedgerEntry accountId="5010" amount="12000.00"><ObjectReference dimId="1" objectId="10" /></LedgerEntry>
+        <LedgerEntry accountId="2641" amount="3000.00" />
+        <LedgerEntry accountId="1930" amount="-15000.00" />
+      </JournalEntry>
+      <JournalEntry id="4" journalDate="2025-04-20" text="Virke Byggmax &quot;Ek 22x145&quot;">
+        <EntryInfo date="2026-01-10" by="AL" />
+        <LedgerEntry accountId="4010" amount="18000.00"><ObjectReference dimId="1" objectId="20" /><ObjectReference dimId="6" objectId="P1" /><Overstrike date="2025-04-22" by="AL" /></LedgerEntry>
+        <LedgerEntry accountId="4010" amount="20000.00"><ObjectReference dimId="1" objectId="20" /><ObjectReference dimId="6" objectId="P1" /></LedgerEntry>
+        <LedgerEntry accountId="2641" amount="5000.00" />
+        <LedgerEntry accountId="2440" amount="-25000.00" />
+      </JournalEntry>
+      <JournalEntry id="5" journalDate="2025-05-05" text="Betalning Byggmax">
+        <EntryInfo date="2026-01-10" by="AL" />
+        <LedgerEntry accountId="2440" amount="25000.00" />
+        <LedgerEntry accountId="1930" amount="-25000.00" />
+      </JournalEntry>
+  </Journal>
+</Sie>

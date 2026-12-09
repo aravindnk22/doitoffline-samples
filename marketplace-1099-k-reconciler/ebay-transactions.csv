@@ -1,0 +1,6 @@
+Transaction creation date,Type,Order number,Item title,Gross transaction amount,Shipping and handling,eBay collected tax,Final Value Fee,You paid,Personal
+2026-03-01,Order,111,Old sofa,200.00,30.00,18.40,25.00,600,yes
+2026-03-05,Order,222,Vintage lamp,80.00,10.00,7.20,11.00,20,yes
+2026-03-09,Order,333,Phone case,15.00,4.00,1.52,2.50,,no
+2026-03-12,Refund,333,Phone case,-19.00,,,,,
+2026-03-20,Payout,,,-250.00,,,,,

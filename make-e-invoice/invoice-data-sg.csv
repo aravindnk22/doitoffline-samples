@@ -1,0 +1,26 @@
+Invoice number,INV-SG-0007
+Issue date,2026-11-28
+Due date,2026-12-28
+Currency,SGD
+Buyer reference,PO-2201
+Payment terms,Net 30
+Seller name,Lion City Design Pte Ltd
+Seller GST registration number,M90312345A
+Seller UEN,201912345A
+Seller street,1 Raffles Place
+Seller postcode,048616
+Seller town,Singapore
+Seller country,SG
+Seller email,accounts@lioncity.example
+Seller electronic address,0195:SGUEN201912345A
+Buyer name,Orchard Retail Pte Ltd
+Buyer UEN,201811111K
+Buyer street,2 Orchard Turn
+Buyer postcode,238801
+Buyer town,Singapore
+Buyer country,SG
+Buyer electronic address,0195:SGUEN201811111K
+
+Description,Quantity,Unit,Unit price,GST %
+Brand identity design,1,pcs,4500,9
+Website banner set,3,pcs,150,9

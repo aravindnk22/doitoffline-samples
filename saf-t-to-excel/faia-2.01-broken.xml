@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AuditFile xmlns="urn:OECD:StandardAuditFile-Taxation/2.00">
+<Header>
+<AuditFileVersion>2.01</AuditFileVersion>
+<AuditFileCountry>LU</AuditFileCountry>
+<AuditFileDateCreated>2026-01-20</AuditFileDateCreated>
+<SoftwareCompanyName>Exemple Logiciels SARL</SoftwareCompanyName>
+<SoftwareID>Compta</SoftwareID>
+<SoftwareVersion>4.2</SoftwareVersion>
+<Company><RegistrationNumber>B123456</RegistrationNumber><Name>Moselle Conseil SARL</Name></Company>
+<DefaultCurrencyCode>EUR</DefaultCurrencyCode>
+<SelectionCriteria><SelectionStartDate>2025-01-01</SelectionStartDate><SelectionEndDate>2025-12-31</SelectionEndDate></SelectionCriteria>
+<TaxAccountingBasis>Invoice accounting</TaxAccountingBasis>
+</Header>
+<MasterFiles>
+<GeneralLedgerAccounts>
+<Account><AccountID>411000</AccountID><AccountDescription>Clients</AccountDescription><StandardAccountID>411</StandardAccountID><AccountType>Asset</AccountType><OpeningDebitBalance>0.00</OpeningDebitBalance><ClosingDebitBalance>1170.00</ClosingDebitBalance></Account>
+<Account><AccountID>512000</AccountID><AccountDescription>Banque</AccountDescription><StandardAccountID>512</StandardAccountID><AccountType>Asset</AccountType><OpeningDebitBalance>2000.00</OpeningDebitBalance><ClosingDebitBalance>2100.00</ClosingDebitBalance></Account>
+<Account><AccountID>101000</AccountID><AccountDescription>Capital</AccountDescription><StandardAccountID>101</StandardAccountID><AccountType>Equity</AccountType><OpeningCreditBalance>2000.00</OpeningCreditBalance><ClosingCreditBalance>2000.00</ClosingCreditBalance></Account>
+<Account><AccountID>706000</AccountID><AccountDescription>Prestations de services</AccountDescription><StandardAccountID>706</StandardAccountID><AccountType>Income</AccountType><OpeningCreditBalance>0.00</OpeningCreditBalance><ClosingCreditBalance>900.00</ClosingCreditBalance></Account>
+<Account><AccountID>461410</AccountID><AccountDescription>TVA collectée</AccountDescription><StandardAccountID>4614</StandardAccountID><AccountType>Liability</AccountType><OpeningCreditBalance>0.00</OpeningCreditBalance><ClosingCreditBalance>170.00</ClosingCreditBalance></Account>
+</GeneralLedgerAccounts>
+<Customers><Customer><CompanyStructure><RegistrationNumber>B654321</RegistrationNumber><Name>Kirchberg Tech SA</Name></CompanyStructure><CustomerID>C001</CustomerID><AccountID>411000</AccountID><OpeningDebitBalance>0.00</OpeningDebitBalance><ClosingDebitBalance>1170.00</ClosingDebitBalance></Customer></Customers>
+<TaxTable><TaxTableEntry><TaxType>TVA</TaxType><Description>Taxe sur la valeur ajoutée</Description><TaxCodeDetails><TaxCode>V17</TaxCode><Description>TVA 17%</Description><TaxPercentage>17</TaxPercentage><Country>LU</Country></TaxCodeDetails></TaxTableEntry></TaxTable>
+</MasterFiles>
+<GeneralLedgerEntries>
+<NumberOfEntries>2</NumberOfEntries><TotalDebit>1170.00</TotalDebit><TotalCredit>1170.00</TotalCredit>
+<Journal><JournalID>VT</JournalID><Description>Ventes</Description><Type>Sales</Type>
+<Transaction><TransactionID>VT-001</TransactionID><Period>3</Period><PeriodYear>2025</PeriodYear><TransactionDate>2025-03-31</TransactionDate><Description>Facture 2025-014</Description><SystemEntryDate>2025-03-31</SystemEntryDate><GLPostingDate>2025-03-31</GLPostingDate>
+<Line><RecordID>1</RecordID><AccountID>411000</AccountID><CustomerID>C001</CustomerID><Description>Line 1</Description><DebitAmount><Amount>1170.00</Amount></DebitAmount></Line>
+<Line><RecordID>2</RecordID><AccountID>706000</AccountID><Description>Line 2</Description><CreditAmount><Amount>1000.00</Amount></CreditAmount></Line>
+<Line><RecordID>3</RecordID><AccountID>461410</AccountID><Description>Line 3</Description><CreditAmount><Amount>170.00</Amount></CreditAmount></Line>
+</Transaction>
+<Transaction><TransactionID>VT-002</TransactionID><Period>6</Period><PeriodYear>2025</PeriodYear><TransactionDate>2025-06-30</TransactionDate><Description>Avoir mal saisi</Description><SystemEntryDate>2025-06-30</SystemEntryDate><GLPostingDate>2025-06-30</GLPostingDate>
+<Line><RecordID>1</RecordID><AccountID>706000</AccountID><Description>Line 1</Description><DebitAmount><Amount>100.00</Amount></DebitAmount></Line>
+<Line><RecordID>2</RecordID><AccountID>709000</AccountID><Description>Line 2</Description><CreditAmount><Amount>90.00</Amount></CreditAmount></Line>
+</Transaction>
+</Journal>
+</GeneralLedgerEntries>
+<SourceDocuments><SalesInvoices><NumberOfEntries>1</NumberOfEntries><Invoice><InvoiceNo>2025-014</InvoiceNo><Line><LineNumber>1</LineNumber><AccountID>706000</AccountID><InvoiceLineAmount><Amount>1000.00</Amount></InvoiceLineAmount><DebitCreditIndicator>C</DebitCreditIndicator></Line></Invoice></SalesInvoices></SourceDocuments>
+</AuditFile>

@@ -1,0 +1,6 @@
+Joined: 2019-03-01
+Last working day: 2026-02-28
+Basic salary: 12000
+Unpaid leave days: 10
+Unused leave days: 10
+

@@ -1,0 +1,5 @@
+Datum;Konto;Typ av transaktion;Värdepapper/beskrivning;Antal;Kurs;Belopp;Courtage;Valuta;ISIN
+2024-02-01;Depå;Köp;Investor B;100;200,00;-20000,00;39,00;SEK;SE0015811963
+2025-05-01;Depå;Köp;Investor B;100;250,00;-25000,00;39,00;SEK;SE0015811963
+2026-06-01;Depå;Sälj;Investor B;-150;300,00;45000,00;45,00;SEK;SE0015811963
+2026-06-02;ISK;Sälj;Volvo B;-10;250,00;2500,00;1,00;SEK;SE0000115446

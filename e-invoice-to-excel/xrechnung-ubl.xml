@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ubl:Invoice xmlns:ubl="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2"
+    xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+    xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
+  <cbc:CustomizationID>urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0</cbc:CustomizationID>
+  <cbc:ProfileID>urn:fdc:peppol.eu:2017:poacc:billing:01:1.0</cbc:ProfileID>
+  <cbc:ID>RE-2026-1047</cbc:ID>
+  <cbc:IssueDate>2026-11-03</cbc:IssueDate>
+  <cbc:DueDate>2026-12-03</cbc:DueDate>
+  <cbc:InvoiceTypeCode>380</cbc:InvoiceTypeCode>
+  <cbc:Note>Leistungszeitraum siehe Positionen. Vielen Dank für Ihren Auftrag.</cbc:Note>
+  <cbc:DocumentCurrencyCode>EUR</cbc:DocumentCurrencyCode>
+  <cbc:BuyerReference>04011000-12345-34</cbc:BuyerReference>
+  <cac:InvoicePeriod><cbc:StartDate>2026-10-01</cbc:StartDate><cbc:EndDate>2026-10-31</cbc:EndDate></cac:InvoicePeriod>
+  <cac:OrderReference><cbc:ID>PO-2026-0815</cbc:ID></cac:OrderReference>
+  <cac:AdditionalDocumentReference>
+    <cbc:ID>Stundenzettel</cbc:ID>
+    <cbc:DocumentDescription>Stundenzettel Oktober</cbc:DocumentDescription>
+    <cac:Attachment><cbc:EmbeddedDocumentBinaryObject mimeCode="text/csv" filename="stundenzettel.csv">RGF0dW07U3R1bmRlbjtUw6R0aWdrZWl0CjIwMjYtMTAtMDI7Niw1O0FuYWx5c2UKMjAyNi0xMC0wNTs4O0VudHdpY2tsdW5nCg==</cbc:EmbeddedDocumentBinaryObject></cac:Attachment>
+  </cac:AdditionalDocumentReference>
+  <cac:AccountingSupplierParty>
+      <cac:Party>
+        <cbc:EndpointID schemeID="EM">rechnung@nordlicht.example</cbc:EndpointID>
+        <cac:PostalAddress>
+          <cbc:StreetName>Hafenstraße 12</cbc:StreetName>
+          <cbc:CityName>Hamburg</cbc:CityName>
+          <cbc:PostalZone>20457</cbc:PostalZone>
+          <cac:Country><cbc:IdentificationCode>DE</cbc:IdentificationCode></cac:Country>
+        </cac:PostalAddress>
+        <cac:PartyTaxScheme><cbc:CompanyID>DE298765432</cbc:CompanyID><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:PartyTaxScheme>
+        <cac:PartyLegalEntity><cbc:RegistrationName>Nordlicht Software GmbH</cbc:RegistrationName></cac:PartyLegalEntity>
+        <cac:Contact><cbc:Name>Buchhaltung</cbc:Name><cbc:Telephone>+49 40 123456</cbc:Telephone><cbc:ElectronicMail>rechnung@nordlicht.example</cbc:ElectronicMail></cac:Contact>
+      </cac:Party>
+  </cac:AccountingSupplierParty>
+  <cac:AccountingCustomerParty>
+      <cac:Party>
+        <cbc:EndpointID schemeID="EM">eingangsrechnung@stadtwerke.example</cbc:EndpointID>
+        <cac:PostalAddress>
+          <cbc:StreetName>Rathausplatz 1</cbc:StreetName>
+          <cbc:CityName>Musterstadt</cbc:CityName>
+          <cbc:PostalZone>12345</cbc:PostalZone>
+          <cac:Country><cbc:IdentificationCode>DE</cbc:IdentificationCode></cac:Country>
+        </cac:PostalAddress>
+        <cac:PartyLegalEntity><cbc:RegistrationName>Stadtwerke Musterstadt</cbc:RegistrationName></cac:PartyLegalEntity>
+        <cac:Contact><cbc:Name>Buchhaltung</cbc:Name><cbc:Telephone>+49 40 123456</cbc:Telephone><cbc:ElectronicMail>eingangsrechnung@stadtwerke.example</cbc:ElectronicMail></cac:Contact>
+      </cac:Party>
+  </cac:AccountingCustomerParty>
+  <cac:PaymentMeans>
+    <cbc:PaymentMeansCode>58</cbc:PaymentMeansCode>
+    <cbc:PaymentID>RE-2026-1047</cbc:PaymentID>
+    <cac:PayeeFinancialAccount>
+      <cbc:ID>DE02120300000000202051</cbc:ID>
+      <cbc:Name>Nordlicht Software GmbH</cbc:Name>
+      <cac:FinancialInstitutionBranch><cbc:ID>BYLADEM1001</cbc:ID></cac:FinancialInstitutionBranch>
+    </cac:PayeeFinancialAccount>
+  </cac:PaymentMeans>
+  <cac:PaymentTerms><cbc:Note>Zahlbar innerhalb von 30 Tagen ohne Abzug.</cbc:Note></cac:PaymentTerms>
+  <cac:TaxTotal>
+    <cbc:TaxAmount currencyID="EUR">858.22</cbc:TaxAmount>
+    <cac:TaxSubtotal>
+      <cbc:TaxableAmount currencyID="EUR">4487.50</cbc:TaxableAmount>
+      <cbc:TaxAmount currencyID="EUR">852.63</cbc:TaxAmount>
+      <cac:TaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>19</cbc:Percent><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:TaxCategory>
+    </cac:TaxSubtotal>
+    <cac:TaxSubtotal>
+      <cbc:TaxableAmount currencyID="EUR">79.80</cbc:TaxableAmount>
+      <cbc:TaxAmount currencyID="EUR">5.59</cbc:TaxAmount>
+      <cac:TaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>7</cbc:Percent><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:TaxCategory>
+    </cac:TaxSubtotal>
+  </cac:TaxTotal>
+  <cac:LegalMonetaryTotal>
+    <cbc:LineExtensionAmount currencyID="EUR">4567.30</cbc:LineExtensionAmount>
+    <cbc:TaxExclusiveAmount currencyID="EUR">4567.30</cbc:TaxExclusiveAmount>
+    <cbc:TaxInclusiveAmount currencyID="EUR">5425.52</cbc:TaxInclusiveAmount>
+    <cbc:PayableAmount currencyID="EUR">5425.52</cbc:PayableAmount>
+  </cac:LegalMonetaryTotal>
+  <cac:InvoiceLine>
+    <cbc:ID>1</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="HUR">42.5</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">4037.50</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Description>Schnittstelle Zählerablesung, Oktober</cbc:Description>
+      <cbc:Name>Softwareentwicklung</cbc:Name>
+      <cac:SellersItemIdentification><cbc:ID>DEV-H</cbc:ID></cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>19</cbc:Percent><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="EUR">95.00</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine>
+    <cbc:ID>2</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="MON">1</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">450.00</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Description>Monatspauschale</cbc:Description>
+      <cbc:Name>Wartungsvertrag Basis</cbc:Name>
+      <cac:SellersItemIdentification><cbc:ID>SLA-M</cbc:ID></cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>19</cbc:Percent><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="EUR">450.00</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine>
+    <cbc:ID>3</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="C62">2</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">79.80</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Description></cbc:Description>
+      <cbc:Name>Fachbuch „Netzwerke im Versorgungsbereich“</cbc:Name>
+      <cac:SellersItemIdentification><cbc:ID>BK-1182</cbc:ID></cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>7</cbc:Percent><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="EUR">39.90</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+</ubl:Invoice>

@@ -1,0 +1,11 @@
+MSRP: 40000
+Selling price: 37000
+Acquisition fee: 895
+Doc fee: 85
+Cash down: 2000
+Residual: 58%
+Money factor: 0.00292
+Term: 36
+Sales tax: 7.25%
+Paint protection: 899
+Monthly payment: 620

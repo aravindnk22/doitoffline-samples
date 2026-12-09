@@ -1,0 +1,5 @@
+Residual: 23200
+Purchase option fee: 300
+Sales tax: 7.25%
+Dealer offer: 27000
+Disposition fee: 395

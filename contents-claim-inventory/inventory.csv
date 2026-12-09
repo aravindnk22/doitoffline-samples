@@ -1,0 +1,6 @@
+ID,Room,Description,Brand,Model,Serial,Qty,Purchase date,Replacement cost,Category
+LR-001,Living room,55 inch television,Example,X55,SN-4471,1,2022-06-15,900.00,Electronics
+LR-002,Living room,Three-seat sofa,,,,1,2019-03-01,1500.00,Furniture
+BR-001,Bedroom,Engagement ring,,,,1,2015-05-01,3200.00,Jewelry
+KT-001,Kitchen,Stand mixer,Example,KM5,,1,2023-11-20,450.00,Appliances
+BR-002,Bedroom,Winter coats,,,,3,2024-01-10,200.00,Clothing
