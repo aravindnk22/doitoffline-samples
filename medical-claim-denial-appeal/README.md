@@ -27,6 +27,8 @@ This is what the automated test does in a real browser. Do the same and compare.
   5 lines: 4 things to raise · $2,300.00 may be protected by the No Surprises Act · $4,185.00 billed against contractual write-offs · 1 duplicate line · appeal by 2027-05-01
   ```
 
+- **You get:** `appeal packet.pdf`
+
 ## More
 
 Tips, what each setting does, and what to do if something's off: [the tool's page](https://doitoffline.app/medical-claim-denial-appeal/).
