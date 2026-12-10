@@ -44,6 +44,7 @@ Each of these is an automated test that runs in a real browser. Do the same and 
 - **Add:** [`bank-export-sbi.xlsx`](bank-export-sbi.xlsx)
 - **Settings:** leave them as they are.
 - **Run:** press **Convert statement**.
+- **Password:** when it asks, type `statement-2026`.
 - **You should see** a summary that includes:
 
   ```text
@@ -82,6 +83,7 @@ Each of these is an automated test that runs in a real browser. Do the same and 
 - **Add:** [`statement-protected.pdf`](statement-protected.pdf)
 - **Settings:** leave them as they are.
 - **Run:** press **Convert statement**.
+- **Password:** when it asks, type `secret`.
 - **You should see** a summary that includes:
 
   ```text

@@ -19,6 +19,7 @@ This is what the automated test does in a real browser. Do the same and compare.
 - **Add:** [`protected-aes-128.pdf`](protected-aes-128.pdf)
 - **Settings:** leave them as they are.
 - **Run:** press **Remove protection**.
+- **Password:** when it asks, type `secret`.
 - **You should see** a summary that includes:
 
   ```text

@@ -32,6 +32,7 @@ Each of these is an automated test that runs in a real browser. Do the same and 
 - **Add:** [`protected-aes-256.pdf`](protected-aes-256.pdf)
 - **Settings:** leave them as they are.
 - **Run:** press **Rotate**.
+- **Password:** when it asks, type `secret`.
 - **You should see** a summary that includes:
 
   ```text

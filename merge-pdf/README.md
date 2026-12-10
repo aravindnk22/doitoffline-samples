@@ -30,6 +30,7 @@ Each of these is an automated test that runs in a real browser. Do the same and 
 - **Add:** [`protected-rc4-128.pdf`](protected-rc4-128.pdf), [`protected-permissions.pdf`](protected-permissions.pdf)
 - **Settings:** leave them as they are.
 - **Run:** press **Merge PDFs**.
+- **Password:** when it asks, type `secret`.
 - **You should see** a summary that includes:
 
   ```text
