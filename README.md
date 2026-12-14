@@ -22,7 +22,7 @@ All the data here is made up: no real person's details, accounts or documents. A
 
 Each sample is a file an automated test adds to the tool in a real browser, and each "You should see" is what that test expects. The folders are rebuilt from the tests whenever a tool changes, so they match the tools on the site.
 
-## Tools (128)
+## Tools (130)
 
 ### Clips & GIFs
 
@@ -143,11 +143,13 @@ Each sample is a file an automated test adds to the tool in a real browser, and 
 | [Check a Qatar WPS salary file (SIF) for errors before the bank does](qatar-wps-sif-file-checker/) | 1 file, 1 test |
 | [Car lease calculator: money factor to APR, add-ons and the real payment](car-lease-calculator/) | 1 file, 1 test |
 | [Lease buyout calculator: buy it, sell it or hand it back?](lease-buyout-calculator/) | 1 file, 1 test |
+| [Lease inclusion amount calculator for a business car (IRS tables)](lease-inclusion-amount-calculator/) | 1 file, 1 test |
 | [Personal injury settlement calculator: fees, costs, liens and your net](personal-injury-settlement-calculator/) | 1 file, 1 test |
 | [Cap table calculator: post-money SAFEs, the option pool shuffle and exit waterfall](cap-table-safe-calculator/) | 1 file, 1 test |
 | [Finnish Incomes Register (tulorekisteri) payroll check: deadlines and IDs](tulorekisteri-payroll-check/) | 1 file, 1 test |
 | [Finnish capital gains: deemed acquisition cost (hankintameno-olettama) per lot](hankintameno-olettama-calculator/) | 1 file, 1 test |
 | [Werkkostenregeling (WKR) check: free space used and the 80% final levy](werkkostenregeling-calculator/) | 1 file, 1 test |
+| [Open your AIS offline: Annual Information Statement JSON to Excel](ais-json-to-excel/) | 1 file, 1 test |
 | [Adjusted cost base (ACB) calculator for Canada: superficial losses and Schedule 3](adjusted-cost-base-calculator/) | 1 file, 1 test |
 | [K4 for Swedish taxes: average cost (genomsnittsmetoden) and SRU files](k4-sru-file-generator/) | 1 file, 1 test |
 | [Belgian stock exchange tax (TOB) for foreign brokers: monthly totals for MyMinfin](tob-beurstaks-calculator/) | 1 file, 1 test |

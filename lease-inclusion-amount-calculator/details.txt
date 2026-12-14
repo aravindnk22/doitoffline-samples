@@ -1,0 +1,4 @@
+Fair market value: 62500
+Lease start: 2025-01-17
+Term: 36 months
+Business use: 75%
