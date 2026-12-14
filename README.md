@@ -22,18 +22,18 @@ All the data here is made up: no real person's details, accounts or documents. A
 
 Each sample is a file an automated test adds to the tool in a real browser, and each "You should see" is what that test expects. The folders are rebuilt from the tests whenever a tool changes, so they match the tools on the site.
 
-## Tools (127)
+## Tools (128)
 
 ### Clips & GIFs
 
 | Tool | Samples |
 | --- | --- |
 | [Convert video to GIF](video-to-gif/) | 2 files, 3 tests |
-| [Compress a GIF](compress-gif/) | 1 file, 1 test |
+| [Compress a GIF](compress-gif/) | 1 file, 2 tests |
 | [Convert GIF to MP4](gif-to-mp4/) | 1 file, 1 test |
 | [Resize a GIF](resize-gif/) | 1 file, 2 tests |
 | [Crop a GIF](crop-gif/) | 1 file, 1 test |
-| [Change GIF speed](change-gif-speed/) | 1 file, 1 test |
+| [Change GIF speed or frame rate](change-gif-speed/) | 1 file, 2 tests |
 
 ### Video
 
@@ -74,6 +74,7 @@ Each sample is a file an automated test adds to the tool in a real browser, and 
 | [Compress a PDF (make it smaller)](compress-pdf/) | 1 file, 1 test |
 | [Make a scanned PDF searchable (OCR)](ocr-pdf/) | 1 file, 1 test |
 | [Flatten a PDF (forms, comments and signatures)](flatten-pdf/) | 1 file, 1 test |
+| [PDF mail merge: fill a PDF form for every row of a spreadsheet](pdf-mail-merge/) | 2 files, 2 tests |
 | [Prepare a PDF for court e-filing or an upload portal](prepare-pdf-for-filing/) | 1 file, 1 test |
 | [Check a PDF for accessibility (ADA, WCAG, PDF/UA)](pdf-accessibility-checker/) | 1 file, 1 test |
 | [Court bundle and Bates numbering: linked index, bookmarks and page numbers](court-bundle-bates-numbering/) | 2 files, 1 test |

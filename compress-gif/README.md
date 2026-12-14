@@ -2,7 +2,7 @@
 
 # Compress a GIF
 
-Make an animated GIF file smaller for email, Slack or Discord. No upload, no size limit.
+Make an animated GIF smaller, or fit it under a limit such as 500 KB or a Slack emoji's 128 KB. No upload.
 
 **Use it:** [doitoffline.app/compress-gif](https://doitoffline.app/compress-gif/): free, in your browser. Your files never leave your device.
 
@@ -12,13 +12,26 @@ A GIF is too big for an email, a chat app's upload limit or a web page that shou
 
 ## Try it with these samples
 
-This is what the automated test does in a real browser. Do the same and compare.
+Each of these is an automated test that runs in a real browser. Do the same and compare.
 
-### Shrinks a GIF to a max width
+### 1. Shrinks a GIF to a max width
 
 - **Add:** [`sample.gif`](sample.gif)
 - **Settings:** leave them as they are.
 - **Run:** press **Compress GIF**.
+- **You get:** `sample-compressed.gif`
+
+### 2. Fits a GIF under a Slack emoji limit
+
+- **Add:** [`sample.gif`](sample.gif)
+- **Settings:** leave them as they are.
+- **Run:** press **Compress GIF**.
+- **You should see** a summary that includes:
+
+  ```text
+  under 128 KB
+  ```
+
 - **You get:** `sample-compressed.gif`
 
 ## More
