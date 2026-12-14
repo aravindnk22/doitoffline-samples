@@ -2,7 +2,7 @@
 
 # Convert PDF to JPG (or PNG)
 
-Turn PDF pages into images to share or post. Choose the pages and the sharpness; nothing is uploaded.
+Turn PDF pages into JPG or PNG images to share or post. Choose the pages and the sharpness. No email, no sign-up, and nothing is uploaded.
 
 **Use it:** [doitoffline.app/pdf-to-jpg](https://doitoffline.app/pdf-to-jpg/): free, in your browser. Your files never leave your device.
 
